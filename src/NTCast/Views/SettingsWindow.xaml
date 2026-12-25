@@ -1,0 +1,35 @@
+<Window x:Class="NTCast.Views.SettingsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:local="using:NTCast.Views"
+        Title="NTCast Settings">
+  <Window.SystemBackdrop><MicaBackdrop /></Window.SystemBackdrop>
+  <ScrollViewer x:Name="Root">
+    <StackPanel Padding="28,20,28,28" Spacing="12" MaxWidth="560">
+
+      <TextBlock Text="Shortcut" Style="{ThemeResource BodyStrongTextBlockStyle}" AutomationProperties.HeadingLevel="Level2" />
+      <local:ShortcutRecorder x:Name="Recorder" />
+
+      <TextBlock Text="General" Style="{ThemeResource BodyStrongTextBlockStyle}" AutomationProperties.HeadingLevel="Level2" Margin="0,16,0,0" />
+      <ToggleSwitch x:Name="StartupToggle" Header="Start with Windows" Toggled="OnStartupToggled" />
+      <ComboBox x:Name="AppearanceBox" Header="Appearance" MinWidth="240" SelectionChanged="OnAppearanceChanged">
+        <!-- In the order of Settings.Appearances. -->
+        <ComboBoxItem Content="Use system setting" />
+        <ComboBoxItem Content="Light" />
+        <ComboBoxItem Content="Dark" />
+      </ComboBox>
+
+      <TextBlock Text="Clipboard" Style="{ThemeResource BodyStrongTextBlockStyle}" AutomationProperties.HeadingLevel="Level2" Margin="0,16,0,0" />
+      <ToggleSwitch x:Name="HistoryToggle" Header="Record clipboard history" Toggled="OnHistoryToggled" />
+      <NumberBox x:Name="DaysBox" Header="Days to keep" Width="240" HorizontalAlignment="Left" SpinButtonPlacementMode="Inline"
+                 ValueChanged="OnDaysChanged" />
+      <NumberBox x:Name="ItemsBox" Header="Number of items to keep" Width="240" HorizontalAlignment="Left" SpinButtonPlacementMode="Inline"
+                 SmallChange="10" LargeChange="100" ValueChanged="OnItemsChanged" />
+
+      <TextBlock Text="About" Style="{ThemeResource BodyStrongTextBlockStyle}" AutomationProperties.HeadingLevel="Level2" Margin="0,16,0,0" />
+      <TextBlock x:Name="VersionText" />
+      <TextBlock Text="Based on Tinycast. Licensed under AGPL-3.0." TextWrapping="Wrap" />
+      <Button Content="Open data folder" Click="OnOpenDataFolder" />
+    </StackPanel>
+  </ScrollViewer>
+</Window>
