@@ -1,0 +1,84 @@
+# Label|IANA id|other names. Accents and apostrophes are dropped before matching.
+UTC|Etc/UTC|utc,gmt
+London|Europe/London|uk,united kingdom,england,britain,great britain,scotland,wales,bst,ldn,lhr,lgw,manchester,edinburgh
+Dublin|Europe/Dublin|ireland
+Lisbon|Europe/Lisbon|portugal,porto
+Madrid|Europe/Madrid|spain,barcelona,valencia,seville
+Paris|Europe/Paris|france,cet,cest,cdg,lyon,marseille,nice
+Brussels|Europe/Brussels|belgium
+Amsterdam|Europe/Amsterdam|netherlands,holland,rotterdam,the hague,ams
+Berlin|Europe/Berlin|germany,hamburg,munich,frankfurt,cologne,stuttgart,dusseldorf,hannover,fra
+Zurich|Europe/Zurich|switzerland,geneva,basel,bern
+Vienna|Europe/Vienna|austria,vie,graz,salzburg,klagenfurt,linz,innsbruck
+Rome|Europe/Rome|italy,milan,florence,naples,venice
+Prague|Europe/Prague|czechia,czech republic
+Warsaw|Europe/Warsaw|poland,krakow
+Budapest|Europe/Budapest|hungary
+Copenhagen|Europe/Copenhagen|denmark
+Oslo|Europe/Oslo|norway
+Stockholm|Europe/Stockholm|sweden,gothenburg,malmo
+Helsinki|Europe/Helsinki|finland
+Athens|Europe/Athens|greece
+Bucharest|Europe/Bucharest|romania
+Sofia|Europe/Sofia|bulgaria
+Kyiv|Europe/Kiev|ukraine,kiev
+Istanbul|Europe/Istanbul|turkey,ankara
+Moscow|Europe/Moscow|russia,st petersburg
+Reykjavik|Atlantic/Reykjavik|iceland
+Cairo|Africa/Cairo|egypt
+Casablanca|Africa/Casablanca|morocco
+Lagos|Africa/Lagos|nigeria,abuja
+Abidjan|Africa/Abidjan|ivory coast,cote divoire
+Accra|Africa/Accra|ghana
+Nairobi|Africa/Nairobi|kenya
+Addis Ababa|Africa/Addis_Ababa|ethiopia
+Johannesburg|Africa/Johannesburg|south africa,cape town,pretoria
+Jerusalem|Asia/Jerusalem|israel,tel aviv
+Beirut|Asia/Beirut|lebanon
+Riyadh|Asia/Riyadh|saudi arabia,jeddah
+Doha|Asia/Qatar|qatar
+Dubai|Asia/Dubai|uae,united arab emirates,abu dhabi,dxb
+Tehran|Asia/Tehran|iran
+Karachi|Asia/Karachi|pakistan,lahore,islamabad
+Kolkata|Asia/Kolkata|india,ist,mumbai,delhi,new delhi,bangalore,bengaluru,chennai,hyderabad,calcutta
+Kathmandu|Asia/Kathmandu|nepal
+Dhaka|Asia/Dhaka|bangladesh
+Colombo|Asia/Colombo|sri lanka
+Bangkok|Asia/Bangkok|thailand
+Ho Chi Minh City|Asia/Ho_Chi_Minh|vietnam,saigon,hanoi
+Jakarta|Asia/Jakarta|indonesia
+Kuala Lumpur|Asia/Kuala_Lumpur|malaysia
+Singapore|Asia/Singapore|sin
+Manila|Asia/Manila|philippines
+Hong Kong|Asia/Hong_Kong|hkg
+Shanghai|Asia/Shanghai|china,beijing,shenzhen,guangzhou
+Taipei|Asia/Taipei|taiwan
+Seoul|Asia/Seoul|south korea,korea,busan,icn
+Tokyo|Asia/Tokyo|japan,jst,osaka,kyoto,nrt,hnd
+Perth|Australia/Perth|
+Adelaide|Australia/Adelaide|
+Brisbane|Australia/Brisbane|
+Sydney|Australia/Sydney|australia,canberra,aest,aedt,syd
+Melbourne|Australia/Melbourne|
+Auckland|Pacific/Auckland|new zealand,wellington
+Honolulu|Pacific/Honolulu|hawaii,hst
+Pago Pago|Pacific/Pago_Pago|american samoa
+Kiritimati|Pacific/Kiritimati|
+Anchorage|America/Anchorage|alaska
+Los Angeles|America/Los_Angeles|sf,san francisco,sfo,lax,seattle,san diego,san jose,las vegas,portland,pt,pst,pdt
+Vancouver|America/Vancouver|
+Denver|America/Denver|mt,mst,mdt
+Phoenix|America/Phoenix|arizona
+Chicago|America/Chicago|ct,cst,cdt,dallas,houston,austin,minneapolis
+New York|America/New_York|nyc,et,est,edt,usa,us,united states,america,boston,washington,washington dc,miami,atlanta,philadelphia,jfk
+Toronto|America/Toronto|canada,montreal,ottawa
+Halifax|America/Halifax|
+Mexico City|America/Mexico_City|mexico
+Bogota|America/Bogota|colombia
+Lima|America/Lima|peru
+Havana|America/Havana|cuba
+Port of Spain|America/Port_of_Spain|trinidad,trinidad and tobago
+Caracas|America/Caracas|venezuela
+Santiago|America/Santiago|chile
+Buenos Aires|America/Argentina/Buenos_Aires|argentina
+Sao Paulo|America/Sao_Paulo|brazil,rio de janeiro,rio,brasilia
